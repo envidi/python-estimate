@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtualenv
+.env
+.venv/
+venv/
+ENV/
+
+# Env files
+.env
+.env.*
+!.env.example   # giữ lại file mẫu
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
